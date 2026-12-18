@@ -1,0 +1,14 @@
+# SSH Keys & Secrets
+*.pem
+*.key
+.env
+
+# macOS / OS files
+.DS_Store
+Thumbs.db
+
+# Terraform (if added later)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
